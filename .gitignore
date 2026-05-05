@@ -1,0 +1,42 @@
+# Exercise workbook (keep local; regenerate seeds with scripts/export_seeds_from_xlsx.py)
+ve_exercise_data.xlsx
+
+# dbt
+target/
+logs/
+dbt_packages/
+package-lock.yml
+.user.yml
+
+# Local DuckDB database(s)
+*.duckdb
+*.duckdb.wal
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables (do not commit secrets)
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Python bytecode / tool caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/

@@ -1,0 +1,11 @@
+version: 2
+
+models:
+  - name: int_metric_bounds
+    description: "Single-row cohort percentiles for winsorization (deal size & deal count in Q4)."
+
+  - name: int_rep_enriched
+    description: "Rep grain: performance + Gong + cleaning flags + deltas + adoption tier."
+    columns:
+      - name: rep_id
+        tests: [not_null, unique]

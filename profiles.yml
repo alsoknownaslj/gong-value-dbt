@@ -1,0 +1,8 @@
+gong_value_dbt:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "gong_local.duckdb"
+      schema: main
+      threads: 4

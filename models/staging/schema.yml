@@ -1,0 +1,14 @@
+version: 2
+
+models:
+  - name: stg_performance
+    description: "Typed performance facts; one row per rep."
+    columns:
+      - name: rep_id
+        tests: [not_null, unique]
+
+  - name: stg_gong
+    description: "Typed Gong engagement facts; one row per rep."
+    columns:
+      - name: rep_id
+        tests: [not_null, unique]

@@ -1,0 +1,20 @@
+version: 2
+
+seeds:
+  - name: raw_performance
+    description: "RavingFan Canada pilot — performance by rep (Q3 vs Q4)."
+    columns:
+      - name: rep_id
+        tests: [not_null, unique]
+      - name: new_hire
+        tests: [not_null]
+      - name: deal_size_q3
+        tests: [not_null]
+      - name: deal_size_q4
+        tests: [not_null]
+
+  - name: raw_gong
+    description: "Gong engagement metrics keyed by rep_id."
+    columns:
+      - name: rep_id
+        tests: [not_null, unique]

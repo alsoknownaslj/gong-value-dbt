@@ -1,0 +1,20 @@
+version: 2
+
+models:
+  - name: mart_rep_value_insights
+    description: "Mart: one row per rep with cleaned metrics and Gong adoption for value storytelling."
+    columns:
+      - name: rep_id
+        tests: [not_null, unique]
+
+  - name: mart_onboarding_drivers
+    description: "New hires only — ramp time and Gong usage averages by adoption tier (for onboarding slide)."
+    columns:
+      - name: gong_adoption_tier
+        tests: [not_null, unique]
+
+  - name: mart_productivity_by_tier
+    description: "All reps — revenue / deal deltas and pitch mix by adoption tier (for productivity slide)."
+    columns:
+      - name: gong_adoption_tier
+        tests: [not_null, unique]

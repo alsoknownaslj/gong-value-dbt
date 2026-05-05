@@ -1,0 +1,32 @@
+name: "gong_value_dbt"
+version: "1.0.0"
+config-version: 2
+
+profile: "gong_value_dbt"
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+
+target-path: "target"
+clean-targets: ["target", "dbt_packages", "logs"]
+
+vars:
+  winsor_upper_quantile: 0.99
+  winsor_lower_quantile: 0.01
+  revenue_mismatch_pct_threshold: 0.05
+
+models:
+  gong_value_dbt:
+    staging:
+      +materialized: view
+    intermediate:
+      +materialized: view
+    marts:
+      +materialized: table
+
+seeds:
+  gong_value_dbt:
+    +column_types:
+      rep_id: integer
